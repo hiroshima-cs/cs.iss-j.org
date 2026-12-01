@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<script>
+var map = {
+  "/ホーム": "https://hiroshima-cs.github.io/",
+  "/研究テーマ": "https://hiroshima-cs.github.io/research.html",
+  "/保有計算機": "https://hiroshima-cs.github.io/computers.html",
+  "/メンバー": "https://hiroshima-cs.github.io/members.html",
+  "/メンバー/中野浩嗣": "https://hiroshima-cs.github.io/nakano.html",
+  "/研究実績": "https://hiroshima-cs.github.io/achievements.html",
+  "/主要学術論文": "https://hiroshima-cs.github.io/papers.html",
+  "/リンク": "https://hiroshima-cs.github.io/links.html",
+  "/リンク/icarus-verilog": "https://hiroshima-cs.github.io/icarus-verilog.html",
+  "/アクセス": "https://hiroshima-cs.github.io/access.html"
+};
+var p = decodeURIComponent(location.pathname).replace(/\/$/, "").replace(/\.html$/, "");
+location.replace(map[p] || "https://hiroshima-cs.github.io/");
+</script>
+</head><body><p>This site has moved to <a href="https://hiroshima-cs.github.io/">https://hiroshima-cs.github.io/</a>.</p></body></html>
